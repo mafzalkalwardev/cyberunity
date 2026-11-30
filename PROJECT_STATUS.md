@@ -23,3 +23,4 @@ live: https://cyberunity.89.168.127.135.nip.io/vnc.html
 - WireGuard wg1 is inside network namespace `cyberunity` with Table=off. The host default route stays on enp0s6. Laneora stays on wg0.
 - The VNC password is not stored in this repository.
 - 2026-11-30 — README.md added before phase 8's screenshots. Image lines are omitted until those files exist. Site metadata waits for the planner pages.
+- 2026-11-30 — Logo is `docs/media/logo.png`, `docs/media/logo.svg`, and `docs/media/og.png`. App icon is `app/icon.png`. Phone, desktop, GIF, and demo video are still absent because the planner UI is not built.

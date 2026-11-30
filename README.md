@@ -1,6 +1,19 @@
+<p align="center">
+  <img src="docs/media/logo.png" alt="CyberUnity logo: two range networks joined by amber pins on an olive map" width="128">
+</p>
+
 # CyberUnity
 
 A field desk that joins two cyber-range networks, ranks the dangerous paths, and shows what a patch changes.
+
+<p align="center">
+  <a href="LICENSE.md"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-1F3D2B?style=for-the-badge&labelColor=1C1915"></a>
+  <a href="https://cyberunity.89.168.127.135.nip.io/vnc.html"><img alt="Live operator browser" src="https://img.shields.io/badge/live-operator%20browser-E3A008?style=for-the-badge&labelColor=1C1915&logo=googlechrome&logoColor=F4F0E6"></a>
+  <a href="https://github.com/mafzalkalwardev/cyberunity"><img alt="GitHub repository" src="https://img.shields.io/badge/github-mafzalkalwardev-1F3D2B?style=for-the-badge&labelColor=1C1915&logo=github&logoColor=F4F0E6"></a>
+  <img alt="Range map" src="https://img.shields.io/badge/desk-range%20map-F4F0E6?style=for-the-badge&labelColor=1F3D2B">
+  <img alt="Five scored paths" src="https://img.shields.io/badge/paths-five%20scored-1F3D2B?style=for-the-badge&labelColor=1C1915">
+  <img alt="A patch updates the score" src="https://img.shields.io/badge/patch-score%20update-E3A008?style=for-the-badge&labelColor=1C1915">
+</p>
 
 **Live:** https://cyberunity.89.168.127.135.nip.io/vnc.html
 
