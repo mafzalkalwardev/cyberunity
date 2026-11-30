@@ -22,3 +22,4 @@ live: https://cyberunity.89.168.127.135.nip.io/vnc.html
 - The Indus VPS browser for this project is separate from Laneora. Display :98, VNC 5902, and noVNC 6081 belong to Routelix and were left running. This project uses display :97, CDP 127.0.0.1:9335, VNC 127.0.0.1:5903, and noVNC 127.0.0.1:6082. The SSH tunnel maps local 6081 to remote 6082.
 - WireGuard wg1 is inside network namespace `cyberunity` with Table=off. The host default route stays on enp0s6. Laneora stays on wg0.
 - The VNC password is not stored in this repository.
+- 2026-11-30 — README.md added before phase 8's screenshots. Image lines are omitted until those files exist. Site metadata waits for the planner pages.
