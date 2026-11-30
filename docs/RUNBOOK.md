@@ -24,17 +24,13 @@ Phase 4 adds `npm run build`.
 
 Not deployed. The operator browser is the part that is already running.
 
-From this PC:
+Open this from any network:
 
-```
-ssh -N -L 6081:127.0.0.1:6082 ubuntu@89.168.127.135
-```
+https://cyberunity.89.168.127.135.nip.io/vnc.html
 
-Then open http://127.0.0.1:6081/vnc.html
+Click Connect, then enter the VNC password. The password is on the server in `/root/cyberunity-vnc.password`. It is not in git.
 
-The server listens on 127.0.0.1:6082 because Routelix already owns 6081. The tunnel above is what makes the local URL port 6081.
-
-The VNC password is on the server in `/root/cyberunity-vnc.password`. It is not in git.
+The browser listens on the VPS at 127.0.0.1:6082. Nginx on this hostname proxies that port over HTTPS. Routelix keeps 6081.
 
 CDP for this browser is 127.0.0.1:9335 on the server. Laneora remains on 9334.
 

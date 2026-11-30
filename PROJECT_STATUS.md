@@ -1,12 +1,12 @@
 # Project status
 
 type: web
-repo:
-live:
+repo: https://github.com/mafzalkalwardev/cyberunity
+live: https://cyberunity.89.168.127.135.nip.io/vnc.html
 
 - [x] 0 intake done
 - [x] 1 docs done
-- [ ] 2 github
+- [x] 2 github done
 - [ ] 3 issues
 - [ ] 4 backend
 - [ ] 5 frontend
