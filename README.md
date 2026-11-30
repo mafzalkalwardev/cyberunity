@@ -2,9 +2,9 @@
   <img src="docs/media/logo.png" alt="CyberUnity logo: two range networks joined by amber pins on an olive map" width="128">
 </p>
 
-# CyberUnity
+<h1 align="center">CyberUnity</h1>
 
-A field desk that joins two cyber-range networks, ranks the dangerous paths, and shows what a patch changes.
+<p align="center">A field desk that joins two cyber-range networks, ranks the dangerous paths, and shows what a patch changes.</p>
 
 <p align="center">
   <a href="LICENSE.md"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-1F3D2B?style=for-the-badge&labelColor=1C1915"></a>
