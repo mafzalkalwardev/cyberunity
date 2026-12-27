@@ -10,14 +10,14 @@
 
 <p align="center">
   <a href="LICENSE.md"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-1F3D2B?style=for-the-badge&labelColor=1C1915"></a>
-  <a href="https://cyberunity.89.168.127.135.nip.io/vnc.html"><img alt="Live operator browser" src="https://img.shields.io/badge/live-operator%20browser-E3A008?style=for-the-badge&labelColor=1C1915&logo=googlechrome&logoColor=F4F0E6"></a>
+  <a href="https://your-domain.example.com/vnc.html"><img alt="Live operator browser" src="https://img.shields.io/badge/live-operator%20browser-E3A008?style=for-the-badge&labelColor=1C1915&logo=googlechrome&logoColor=F4F0E6"></a>
   <a href="https://github.com/mafzalkalwardev/cyberunity"><img alt="GitHub repository" src="https://img.shields.io/badge/github-mafzalkalwardev-1F3D2B?style=for-the-badge&labelColor=1C1915&logo=github&logoColor=F4F0E6"></a>
   <img alt="Range map" src="https://img.shields.io/badge/desk-range%20map-F4F0E6?style=for-the-badge&labelColor=1F3D2B">
   <img alt="Five scored paths" src="https://img.shields.io/badge/paths-five%20scored-1F3D2B?style=for-the-badge&labelColor=1C1915">
   <img alt="A patch updates the score" src="https://img.shields.io/badge/patch-score%20update-E3A008?style=for-the-badge&labelColor=1C1915">
 </p>
 
-**Live:** https://cyberunity.89.168.127.135.nip.io/vnc.html
+**Live:** https://your-domain.example.com/vnc.html
 
 ## What it does
 
@@ -62,7 +62,7 @@ The planner application is not in this repository yet, so there is no `package.j
 
 The operator browser is already running:
 
-1. Open https://cyberunity.89.168.127.135.nip.io/vnc.html
+1. Open https://your-domain.example.com/vnc.html
 2. Click Connect.
 3. Enter the VNC password from the server file `/root/cyberunity-vnc.password`.
 
@@ -82,7 +82,7 @@ CyberUnity joins two network models with a vulnerability list, marks the nodes o
 
 CyberUnity is for an exercise planner who builds a scenario, a trainee who reads the paths and the effect of a patch, and an operator who signs in through the project browser.
 
-**SEO:** The document title is CyberUnity. The description is the one-sentence summary at the top of this file. The canonical URL for the operator browser is https://cyberunity.89.168.127.135.nip.io/vnc.html. The quotable facts are the three answers above. Site files for Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`, and `llms.txt` are added with the planner pages.
+**SEO:** The document title is CyberUnity. The description is the one-sentence summary at the top of this file. The canonical URL for the operator browser is https://your-domain.example.com/vnc.html. The quotable facts are the three answers above. Site files for Open Graph, JSON-LD, `sitemap.xml`, `robots.txt`, and `llms.txt` are added with the planner pages.
 
 **AEO:** The three questions above are the quotable answers. They are stored as text in this README.
 

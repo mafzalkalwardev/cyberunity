@@ -2,7 +2,7 @@
 
 type: web
 repo: https://github.com/mafzalkalwardev/cyberunity
-live: https://cyberunity.89.168.127.135.nip.io/vnc.html
+live: https://your-domain.example.com/vnc.html
 
 - [x] 0 intake done
 - [x] 1 docs done
